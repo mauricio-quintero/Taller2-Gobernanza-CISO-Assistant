@@ -44,7 +44,7 @@ Repositorio de evidencias del taller práctico de gobernanza, gestión de activo
 
 ## Video de sustentación
 
-Pendiente de incorporar enlace de YouTube.
+https://youtu.be/4xlBGi19a4w
 
 ## Consideraciones
 
