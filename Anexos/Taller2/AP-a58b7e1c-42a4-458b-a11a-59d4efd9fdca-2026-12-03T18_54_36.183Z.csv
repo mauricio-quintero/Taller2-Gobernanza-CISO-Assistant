@@ -1,0 +1,142 @@
+﻿Name,Description,Observation,Category,CSF Function,Priority,Status,ETA,Expiry date,Effort,Impact,Cost,Covered requirements,Tasks,Associated evidences,Evidence attachments
+Implementación de MFA y capacitación,,,Technical,Protect,P1,In progress,2026-12-30,,Medium,High,0.00,"7.2 - Competencia
+7.3 - Conciencia
+7.4 - Comunicación
+8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.17 - Información de autenticación
+A.5.36 - Cumplimiento de políticas, reglas y estándares de seguridad de la información
+A.6.3 - Concienciación, educación y formación en materia de seguridad de la información
+A.8.5 - Autenticación segura",,,
+Protección de equipos,,,Technical,Protect,P1,In progress,2027-01-30,,Large,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.10 - Uso aceptable de la información y otros activos asociados
+A.7.7 - Escritorio claro y pantalla clara
+A.7.8 - Ubicación y protección de equipos
+A.8.1 - Dispositivos de punto final de usuario",,,
+Politica de gestion de incidentes de seguridad,"Objetivo: establecer los lineamientos para identificar, reportar, evaluar, responder y recuperar los servicios afectados por incidentes de seguridad de la información en Café Andino S.A.S.
+
+Alcance: colaboradores, proveedores, sistemas de información, infraestructura tecnológica y servicios digitales incluidos en el SGSI.
+
+Lineamientos:
+
+- Establecer canales oficiales para reportar eventos e incidentes de seguridad.
+- Registrar, clasificar y priorizar los incidentes según su impacto.
+- Definir responsables y procedimientos de respuesta.
+- Implementar acciones de contención, erradicación y recuperación.
+- Preservar las evidencias relacionadas con los incidentes.
+- Comunicar los incidentes a las partes interesadas y autoridades cuando corresponda.
+- Documentar las lecciones aprendidas y establecer acciones de mejora.
+- Evaluar periódicamente la efectividad de los procedimientos de respuesta.
+
+Responsable: CISO, con apoyo del jefe de TI.
+
+Aprobación: Gerencia general.
+
+Revisión: semestral y después de incidentes significativos.
+
+Referencia normativa: ISO/IEC 27001:2022, controles A.5.24, A.5.25, A.5.26, A.5.27 y A.5.28.","La política deberá establecer mecanismos de identificación, clasificación, notificación, escalamiento, respuesta y recuperación ante incidentes de seguridad. Su eficacia deberá verificarse mediante registros de incidentes, ejercicios de respuesta y lecciones aprendidas. Se relaciona con los riesgos R.01, R.03, R.04 y R.08 y los controles A.5.24 a A.5.28 de ISO/IEC 27001:2022.",Policy,Respond,P1,In progress,2027-02-28,,Large,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.24 - Planificación y preparación de la gestión de incidentes de seguridad de la información
+A.5.25 - Evaluación y decisión sobre eventos de seguridad de la información
+A.5.26 - Respuesta a incidentes de seguridad de la información
+A.5.27 - Aprender de los incidentes de seguridad de la información
+A.5.28 - Recopilación de pruebas",,,
+Uso seguro de inteligencia artificial,,,Policy,Govern,P1,In progress,2027-02-28,,Medium,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.34 - Privacidad y protección de la información personal
+A.8.12 - Prevención de fuga de datos",,,
+Política general de seguridad de la información,"Objetivo: establecer los lineamientos generales para proteger la confidencialidad, integridad y disponibilidad de la información de Café Andino S.A.S.
+
+Alcance: colaboradores, contratistas, proveedores, activos de información y servicios tecnológicos relacionados con el alcance del SGSI.
+
+Lineamientos:
+
+- Identificar, evaluar y tratar los riesgos de seguridad de la información.
+- Cumplir los requisitos legales, normativos y contractuales aplicables.
+- Establecer responsabilidades en materia de seguridad de la información.
+- Promover la capacitación y sensibilización de los colaboradores.
+- Implementar controles de seguridad y mecanismos de mejora continua.
+- Proteger la información de clientes y garantizar la continuidad de los servicios digitales.
+
+Responsable: CISO.
+
+Aprobación: Gerencia general.
+
+Revisión: anual o cuando se presenten cambios significativos en la organización.
+
+Referencia normativa: ISO/IEC 27001:2022, cláusula 5.2 y control A.5.1.","La política establece el marco general de gobierno del SGSI y orienta el cumplimiento de los objetivos de seguridad. Su aprobación corresponde a la gerencia general. Se propone una revisión anual o cuando se presenten cambios significativos en el contexto organizacional, los riesgos o los requisitos aplicables. Referencia: ISO/IEC 27001:2022, numeral 5.2 y control A.5.1.",Policy,Govern,P1,In progress,2026-12-30,,Medium,High,0.00,"5.2 - Política
+8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.1 - Políticas de seguridad de la información
+A.5.4 - Responsabilidades de gestión
+A.5.10 - Uso aceptable de la información y otros activos asociados",,,
+Revocación de accesos,,,Procedure,Protect,P1,In progress,2026-12-30,,Small,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.11 - Devolución de activos
+A.5.16 - Gestión de identidades
+A.5.18 - Derechos de acceso
+A.6.5 - Responsabilidades después de la terminación o cambio de empleo",,,
+Política de control de acceso,"Objetivo: establecer los lineamientos para controlar el acceso autorizado a los sistemas, aplicaciones y activos de información de Café Andino S.A.S.
+
+Alcance: usuarios internos, administradores, contratistas y terceros que tengan acceso a los recursos tecnológicos incluidos en el SGSI.
+
+Lineamientos:
+
+- Aplicar los principios de mínimo privilegio y necesidad de conocer.
+- Asignar permisos mediante roles previamente definidos y autorizados.
+- Utilizar cuentas individuales y evitar el uso compartido de credenciales.
+- Implementar mecanismos de autenticación multifactor en accesos críticos.
+- Revisar periódicamente los permisos de acceso.
+- Revocar oportunamente los accesos de usuarios desvinculados.
+- Registrar y supervisar los accesos a sistemas críticos.
+
+Responsable: jefe de TI.
+
+Aprobación: Gerencia general.
+
+Revisión: semestral o cuando se presenten cambios tecnológicos relevantes.
+
+Referencia normativa: ISO/IEC 27001:2022, controles A.5.15, A.5.16, A.5.17 y A.5.18.","La implementación de esta política deberá considerar la asignación individual de cuentas, el principio de mínimo privilegio, la autenticación multifactor, la revisión periódica de permisos y la revocación oportuna de accesos. Se relaciona con los riesgos R.01, R.02 y R.05 y los controles A.5.15, A.5.16, A.5.17 y A.5.18 de ISO/IEC 27001:2022.",Policy,Protect,P1,In progress,2027-01-30,,Large,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.3 - Segregación de funciones
+A.5.15 - Control de acceso
+A.5.18 - Derechos de acceso
+A.8.3 - Restricción de acceso a la información
+A.8.5 - Autenticación segura",,,
+Continuidad del servicio de pagos,,,Procedure,Recover,P1,In progress,2027-03-30,,Large,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.22 - Supervisar, revisar y gestionar el cambio de los servicios de los proveedores
+A.5.29 - Seguridad de la información durante la interrupción
+A.5.30 - Preparación de las TIC para la continuidad de las actividades",,,
+Seguridad contractual de proveedores,,,Process,Govern,P1,In progress,2027-02-28,,Medium,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.19 - Seguridad de la información en las relaciones con los proveedores
+A.5.20 - Abordar la seguridad de la información en los acuerdos con los proveedores
+A.5.22 - Supervisar, revisar y gestionar el cambio de los servicios de los proveedores
+A.5.23 - Seguridad de la información para el uso de servicios en la nube
+A.5.31 - Requisitos legales, estatutarios, reglamentarios y contractuales",,,
+Política de protección de datos personales,"Objetivo: establecer los lineamientos para garantizar el tratamiento adecuado y la protección de los datos personales administrados por Café Andino S.A.S.
+
+Alcance: información personal de clientes y demás titulares cuyos datos sean tratados mediante los procesos y servicios incluidos en el SGSI.
+
+Lineamientos:
+
+- Obtener la autorización del titular cuando sea legalmente requerida.
+- Utilizar los datos personales únicamente para las finalidades autorizadas.
+- Restringir el acceso a la información personal.
+- Implementar mecanismos de protección y almacenamiento seguro.
+- Garantizar la atención de consultas y solicitudes de los titulares.
+- Establecer criterios de conservación y eliminación segura de los datos.
+- Gestionar los incidentes que comprometan información personal.
+- Verificar el cumplimiento de las obligaciones aplicables a terceros encargados del tratamiento.
+
+Responsable: dueña de la información de clientes.
+
+Aprobación: Gerencia general.
+
+Revisión: anual o ante cambios normativos relevantes.
+
+Referencia normativa: ISO/IEC 27001:2022, control A.5.34, y Ley 1581 de 2012 de Colombia.","La política deberá orientar el tratamiento autorizado de la información personal, la protección de los datos de clientes y empleados y la evaluación de los servicios tecnológicos externos, incluyendo herramientas de inteligencia artificial. Se relaciona con los riesgos R.06 y R.07 y los controles A.5.31, A.5.34 y A.8.12 de ISO/IEC 27001:2022.",Policy,Protect,P1,In progress,2027-01-30,,Large,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.14 - Transferencia de información
+A.5.31 - Requisitos legales, estatutarios, reglamentarios y contractuales
+A.5.33 - Protección de registros
+A.5.34 - Privacidad y protección de la información personal
+A.8.24 - Uso de la criptografía",,,
+Gestión de parches,,,Technical,Protect,P2,In progress,2026-12-30,,Large,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.8.8 - Gestión de vulnerabilidades técnicas
+A.8.32 - Gestión del cambio",,,
+Pruebas de restauración,,,Procedure,Recover,P1,In progress,2027-01-30,,Medium,High,0.00,"8.3 - Tratamiento de riesgos de seguridad de la información
+A.5.30 - Preparación de las TIC para la continuidad de las actividades
+A.8.13 - Copia de seguridad de la información",,,
